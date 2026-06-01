@@ -1,0 +1,8 @@
+
+
+.list{
+    border: 2px solid color(srgb rgb(100, 31, 31) green blue);
+    background-color: rgb(245, 49, 180);
+    margin: 60px;
+    padding: 40px;
+}
